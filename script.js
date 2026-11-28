@@ -1050,4 +1050,4 @@ if ($('eventDate')) {
 
 render();
 
-console.log('Vida em Ordem 3.3 iniciado com sucesso.');
+console.log('Vida em Ordem 3.4 iniciado com sucesso.');
